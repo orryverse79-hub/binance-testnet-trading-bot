@@ -4,8 +4,8 @@ from bot.orders import place_order
 from bot.validators import *
 from bot.logging_config import setup_logging
 
-API_KEY = "JdUAAxJr8U8kKyYeJMziKswheq6CvFiIW52t5q1JmPtwaeUcFum2bfwCHOZcBrai"
-API_SECRET = "xBfsUnWcFrN81jdp4KC6W65faS4Ecr6McoJVeBGv6yjcbmkB5DiAd0A7rKHZpouo"
+API_KEY = "JdUAAxJr8U8kKyYeJMziKswheq6CvFi5q1JmPtwaeUcFum2bfwCHOZcBrai"
+API_SECRET = "xBfsUnWcFrN81jdp4KC6W65faS4EcrVeBGv6yjcbmkB5DiAd0A7rKHZpouo"
 
 def main():
     setup_logging()
